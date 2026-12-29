@@ -53,7 +53,7 @@ I'm an IT guy and passionate developer who loves solving problems, building smar
 
 ### 📄 My CV Experience
 
-[Miguel Merhi Cv.pdf](https://github.com/user-attachments/files/24271367/Miguel.Merhi.Cv.pdf)
+[Miguel Merhi Cv.pdf]([Miguel Merhi - CV (3).pdf](https://github.com/user-attachments/files/36989769/Miguel.Merhi.-.CV.3.pdf))
 
 ### 📬 Connect With Me
 
